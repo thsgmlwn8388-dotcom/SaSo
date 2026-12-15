@@ -1,0 +1,4 @@
+# Cloudflare가 이 폴더를 서버로 배포할 때 읽는 설정이에요.
+name = "saso-server"
+main = "worker.js"
+compatibility_date = "2025-06-01"
