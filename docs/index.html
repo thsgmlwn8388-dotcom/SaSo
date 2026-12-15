@@ -1,0 +1,698 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>소개팅 사주 궁합</title>
+<meta name="theme-color" content="#ff6f86">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icon-192.png">
+<link rel="apple-touch-icon" href="icon-192.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="사주 소개팅">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Jua&family=Noto+Sans+KR:wght@400;500;700&display=swap">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff4f6,#1c1417);--wall:light-dark(#ffe3e8,#140e11);--card:light-dark(#ffffff,#2a1d22);--ink:light-dark(#3b2a2f,#f8eaee);--mute:light-dark(#9b8189,#bba0a8);--pink:light-dark(#ff6f86,#ff8a9d);--pink2:light-dark(#ffd6de,#4a2933);--pink3:light-dark(#fff0f3,#33232a);--sea:light-dark(#5b8fd6,#8fb8ee);--sea2:light-dark(#e6f0fc,#1f2937);--gold:#ffc94d;--sh:0 6px 20px light-dark(#ffb3c133,#0006)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--wall);color:var(--ink);font:16px/1.6 "Noto Sans KR",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3,.jua{font-family:Jua,"Noto Sans KR",sans-serif;font-weight:400;line-height:1.2;margin:0}
+button{font:inherit;cursor:pointer;color:inherit}
+input{font:inherit;font-size:16px;color:var(--ink);background:var(--pink3);border:1.5px solid var(--pink2);border-radius:14px;padding:9px 12px;min-height:44px;width:100%}
+:focus-visible{outline:3px solid var(--pink);outline-offset:2px}
+.note{font-size:13px;color:var(--mute)}
+pre,.scroll{overflow-x:auto}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+.deco{position:fixed;inset:0;pointer-events:none;z-index:0}
+.shell{position:relative;z-index:1;max-width:460px;margin:0 auto;min-height:100vh;background:var(--bg);padding:0 16px 150px}
+@media(min-width:520px){.shell{box-shadow:0 0 0 1px var(--pink2),0 20px 60px light-dark(#ff8fa033,#0008)}}
+.top{display:flex;align-items:center;gap:10px;padding:16px 0 8px}
+.top h1{font-size:28px;color:var(--pink)}
+.top p{margin:0;font-size:13px;color:var(--mute)}
+.mascot{width:54px;height:54px;flex:none}
+.bob{animation:bob 2.4s ease-in-out infinite}
+@keyframes bob{50%{transform:translateY(-4px)}}
+.view{display:none}.view.on{display:block}
+.card{background:var(--card);border-radius:24px;padding:16px;margin:14px 0;box-shadow:var(--sh)}
+.card h2{font-size:21px;margin-bottom:6px}
+.chip{display:inline-flex;align-items:center;gap:4px;padding:3px 10px;border-radius:999px;background:var(--pink2);color:var(--pink);font-size:13px;font-weight:700}
+.chip.b{background:var(--sea2);color:var(--sea)}
+.cta{display:flex;align-items:center;justify-content:center;gap:8px;width:100%;min-height:54px;border:0;border-radius:999px;background:linear-gradient(90deg,#ff8a9c,#ff6f86);color:#fff;font:20px Jua,sans-serif;box-shadow:0 8px 18px #ff6f8655}
+.cta:disabled{opacity:.6;cursor:wait}
+.soft{min-height:44px;border:0;border-radius:999px;padding:0 16px;background:var(--pink2);color:var(--pink);font-weight:700}
+.soft.b{background:var(--sea2);color:var(--sea)}
+</style>
+<svg class="deco" aria-hidden="true" id="deco"></svg>
+<div class="shell">
+<div class="top">
+  <svg class="mascot bob" viewBox="0 0 64 64" aria-hidden="true"><path d="M32 57C13 44 5 34 5 22 5 12 13 6 21 6c5 0 9 3 11 7 2-4 6-7 11-7 8 0 16 6 16 16 0 12-8 22-27 35z" fill="#ff8a9c"/><path d="M14 18c1-5 5-8 9-8" stroke="#fff" stroke-width="3" stroke-linecap="round" fill="none" opacity=".7"/><circle cx="23" cy="28" r="3" fill="#3b2a2f"/><circle cx="41" cy="28" r="3" fill="#3b2a2f"/><ellipse cx="18" cy="35" rx="4" ry="2.5" fill="#ff5470" opacity=".5"/><ellipse cx="46" cy="35" rx="4" ry="2.5" fill="#ff5470" opacity=".5"/><path d="M28 35q4 4 8 0" stroke="#3b2a2f" stroke-width="2.4" fill="none" stroke-linecap="round"/><path d="M53 4l2 5 5 1-4 3 1 5-4-3-4 3 1-5-4-3 5-1z" fill="#ffc94d"/></svg>
+  <div><h1>사주 소개팅</h1><p>믿거나 말거나, 우리 둘의 설렘 지수</p></div>
+</div>
+
+<style>
+.match{background:linear-gradient(135deg,#ffb3c0,#ff8a9c);color:#fff;border-radius:26px;padding:18px 16px;margin-top:6px;box-shadow:var(--sh);display:grid;grid-template-columns:1fr auto 1fr;align-items:center;text-align:center;gap:6px}
+.match .av{width:76px;height:76px;margin:0 auto 4px}
+.match .nm{font:19px Jua,sans-serif}
+.match .hb{display:grid;justify-items:center}
+.match .hb svg{width:40px;height:40px;animation:beat 1.6s ease-in-out infinite}
+@keyframes beat{15%{transform:scale(1.15)}30%{transform:scale(1)}}
+.match .sc{font:30px Jua,sans-serif;line-height:1}
+.match .gr{font-size:13px;font-weight:700;background:#ffffff40;border-radius:999px;padding:2px 10px;margin-top:4px}
+.prof{border-radius:24px;padding:14px;margin:14px 0;background:var(--card);box-shadow:var(--sh);border:2px solid var(--pink2)}
+.prof.m{border-color:var(--sea2)}
+.ph{display:flex;align-items:center;gap:10px}
+.ph .av{width:48px;height:48px;flex:none}
+.ph h3{font-size:20px}
+.ph .grow{flex:1}
+.mini{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:5px;margin:12px 0 8px;text-align:center}
+.mini .lb{font-size:12px;color:var(--mute)}
+.mini .tg{font-size:12px;font-weight:500;color:var(--mute)}
+.mini .me{color:var(--pink);font-weight:700}
+.t{height:52px;border-radius:14px;display:grid;place-content:center;line-height:1}
+.t b{font:700 26px "Noto Serif KR","Noto Sans KR",serif}
+.t small{font-size:11px;margin-top:2px;opacity:.85}
+.e0{background:#6cc591;color:#fff}.e1{background:#ff7a72;color:#fff}.e2{background:#ffd36e;color:#5a4320}.e3{background:#f3f1ef;color:#4b4448;box-shadow:inset 0 0 0 1.5px #e0dbd7}.e4{background:#4a4650;color:#fff}
+.t.x{background:transparent;box-shadow:inset 0 0 0 2px var(--pink2);color:var(--mute)}
+.oh{display:flex;height:10px;border-radius:5px;overflow:hidden;background:var(--pink3)}
+.ohl{display:flex;flex-wrap:wrap;gap:0 10px;font-size:12px;color:var(--mute);margin-top:2px}
+.dwl{font-size:13px;color:var(--mute);margin-top:4px}
+.form{display:none;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;margin-top:10px}
+.form.on{display:grid}
+.form label{font-size:12px;color:var(--mute);display:grid;gap:2px}
+.form .full{grid-column:1/-1}
+.chk{display:flex!important;align-items:center;gap:8px;min-height:44px;font-size:14px!important}
+.chk input{width:22px;min-height:22px;accent-color:var(--pink)}
+.acts{display:flex;gap:8px;flex-wrap:wrap;margin-top:8px}
+.acts input{display:none}
+.acts label{display:inline-flex;align-items:center}
+.status{font-size:13px;margin-top:6px}
+.warn{color:var(--pink);font-weight:700}
+.when{display:flex;align-items:center;gap:10px}
+.when label{flex:1;font-size:13px;color:var(--mute);display:grid;gap:2px}
+</style>
+<style>
+.hero{text-align:center;padding:6px 0 2px}
+.hero h2{font-size:25px}
+.hero h2 em{font-style:normal;color:var(--pink)}
+.hero p{margin:4px 0 0;color:var(--mute);font-size:15px}
+.slots{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:12px;margin-top:16px}
+.slot{background:var(--card);border-radius:24px;box-shadow:var(--sh);padding:12px;text-align:center;border:2.5px dashed var(--pink2);display:flex;flex-direction:column;gap:6px}
+.slot.m{border-color:var(--sea2)}
+.slot.done{border-style:solid}
+.slot .pick{display:grid;justify-items:center;gap:6px;cursor:pointer;padding:6px 0;border-radius:18px}
+.slot .pick input{display:none}
+.slot .av{width:64px;height:64px}
+.slot .plus{width:30px;height:30px;border-radius:50%;background:var(--pink);color:#fff;display:grid;place-content:center;font:22px/1 Jua,sans-serif;margin-top:-22px;margin-left:44px;border:3px solid var(--card)}
+.slot.m .plus{background:var(--sea)}
+.slot .ttl{font:18px Jua,sans-serif}
+.slot .sm{font-size:13px;color:var(--mute);line-height:1.4}
+.slot .thumb{width:100%;height:120px;object-fit:cover;object-position:top;border-radius:14px;display:none}
+.slot .got{font-size:14px;font-weight:700;line-height:1.45}
+.slot .lnk{border:0;background:none;color:var(--mute);font-size:13px;text-decoration:underline;min-height:36px}
+.slot .form{grid-template-columns:minmax(0,1fr);text-align:left}
+.or{display:flex;align-items:center;gap:10px;color:var(--mute);font-size:13px;margin:14px 0 6px}
+.or::before,.or::after{content:"";flex:1;height:1px;background:var(--pink2)}
+.alt{display:flex;gap:8px;justify-content:center;flex-wrap:wrap}
+#homeStart,#homeProf{display:none}#homeStart.on,#homeProf.on{display:block}
+</style>
+<section class="view" id="v-home">
+ <div id="homeStart">
+  <div class="hero"><h2>우리 둘,<br><em>잘 맞을까?</em></h2><p>만세력 캡처 두 장이면 끝! 심리테스트처럼 가볍게 봐 주세요 🍀</p></div>
+  <div class="slots"><div class="slot" id="sf"></div><div class="slot m" id="sm"></div></div>
+  <div class="card when"><label>소개팅 날짜<input type="date" id="sdate"></label></div>
+  <button class="cta" id="go" disabled>우리 둘의 미래 보러 가기 💞</button>
+  <p class="note" id="goHint" style="text-align:center;margin:8px 0 0">두 사람 다 넣으면 버튼에 불이 들어와요</p>
+  <div class="or">캡처가 없어도 괜찮아요</div>
+  <div class="alt"><button class="soft" id="manualBoth">생년월일로 적을래요</button><button class="soft b" id="demo">예시 커플 먼저 구경하기</button></div>
+ </div>
+ <div id="homeProf">
+  <div class="match" id="matchCard"></div>
+  <div class="prof" id="pf"></div>
+  <div class="prof m" id="pm"></div>
+  <div class="alt"><button class="soft" id="restart">다른 커플도 해 볼래요</button><button class="cta" id="toReport" style="width:auto;padding:0 22px">우리 둘 케미 보기 💞</button></div>
+ </div>
+
+  <p class="note" style="text-align:center">사주는 심리테스트처럼 재미로만 봐 주세요! 진짜 케미는 만나서 확인하기 💗<br>넣은 정보와 사진은 어디에도 저장하지 않아요.</p>
+</section>
+
+<style>
+.rhead{text-align:center;padding-top:6px}
+.rhead .pair{display:flex;justify-content:center;align-items:center;gap:8px;margin-bottom:8px}
+.rhead .pair .av{width:58px;height:58px}
+.rhead .pair .hs{width:28px;height:28px}
+.rhead h2{font-size:23px}
+.rhead h2 em{font-style:normal;color:var(--pink)}
+.gauge{position:relative;max-width:260px;margin:4px auto 0}
+.gauge svg{width:100%;display:block}
+.gauge .num{position:absolute;left:0;right:0;bottom:6px;text-align:center}
+.gauge .num b{font:52px/1 Jua,sans-serif;color:var(--pink)}
+.gauge .num span{display:block;font-size:13px;color:var(--mute)}
+.gline{text-align:center;font-weight:700;margin:6px 0 0}
+.bars{display:grid;gap:14px}
+.bar .row{display:flex;justify-content:space-between;align-items:baseline;gap:8px}
+.bar .name{font:17px Jua,sans-serif}
+.bar .v{font-weight:700;color:var(--pink);font-variant-numeric:tabular-nums}
+.bar .trk{height:12px;background:var(--pink3);border-radius:6px;overflow:hidden;margin:4px 0}
+.bar .trk i{display:block;height:100%;background:linear-gradient(90deg,#ffb3c0,#ff6f86);border-radius:6px}
+.bar .why{font-size:14px;color:var(--mute);line-height:1.5}
+.bonus{margin-top:14px;padding:12px 14px;border-radius:18px;background:linear-gradient(135deg,#fff3c4,#ffe08a);color:#5a4320;font-weight:500;font-size:15px}
+.loading{display:none;text-align:center;padding:22px 10px}
+.loading.on{display:block}
+.loading svg{width:64px;height:64px}
+.err{color:var(--pink);font-weight:700;text-align:center}
+.ai{display:none}.ai.on{display:block}
+.quote{background:var(--pink2);border-radius:24px;padding:18px;margin:14px 0;font:20px/1.45 Jua,sans-serif;color:var(--pink);text-align:center}
+.who{display:flex;gap:10px;align-items:flex-start}
+.who .av{width:44px;height:44px;flex:none}
+.who h3{font-size:18px}
+.who p{margin:2px 0 0}
+details.qa{background:var(--card);border-radius:20px;margin:10px 0;box-shadow:var(--sh);overflow:hidden}
+details.qa summary{list-style:none;padding:14px 44px 14px 16px;font:17px Jua,sans-serif;cursor:pointer;position:relative}
+details.qa summary::-webkit-details-marker{display:none}
+details.qa summary::after{content:"+";position:absolute;right:16px;top:10px;font-size:24px;color:var(--pink)}
+details.qa[open] summary::after{content:"–"}
+details.qa p{margin:0;padding:0 16px 16px}
+.tips{display:grid;gap:10px}
+.tip{display:flex;gap:10px;align-items:flex-start;background:var(--pink3);border-radius:18px;padding:12px}
+.tip.b{background:var(--sea2)}
+.tip .ic{width:36px;height:36px;flex:none;border-radius:12px;background:var(--card);display:grid;place-content:center}
+.tip .ic svg{width:22px;height:22px}
+.tip b{display:block;font:16px Jua,sans-serif}
+.tip span{font-size:15px}
+.sec{font-size:20px;margin:22px 0 6px}
+</style>
+<section class="view" id="v-report">
+  <div class="rhead"><div class="pair" id="rpair"></div><h2 id="rtitle"></h2></div>
+  <div class="card">
+    <div class="gauge"><svg viewBox="0 0 200 112" aria-hidden="true"><defs><linearGradient id="gg"><stop offset="0" stop-color="#ffc2cc"/><stop offset="1" stop-color="#ff6f86"/></linearGradient></defs><path d="M16 100a84 84 0 0 1 168 0" fill="none" stroke="var(--pink3)" stroke-width="18" stroke-linecap="round"/><path id="garc" d="M16 100a84 84 0 0 1 168 0" fill="none" stroke="url(#gg)" stroke-width="18" stroke-linecap="round" pathLength="100" stroke-dasharray="0 100"/></svg><div class="num"><b id="total">–</b><span>설렘 지수 / 100</span></div></div>
+    <p class="gline" id="gline"></p>
+  </div>
+  <div class="card"><h2>설렘 지수 뜯어보기</h2><p class="note" style="margin:0 0 12px">재미로 만든 기준이지만 규칙은 확실해요. 같은 두 사람은 언제 넣어도 같은 점수!</p><div class="bars" id="bars"></div><div id="bonus"></div></div>
+  <div class="loading" id="load1"></div>
+  <p class="err" id="err1"></p>
+  <div id="retry1" style="display:none"><button class="cta" id="go1">이야기 다시 받아 오기 💌</button></div>
+  <div class="ai" id="ai1">
+    <div class="quote" id="summary"></div>
+    <div class="card" id="people"></div>
+    <div class="card" id="funC"><span class="chip">💡 이거 신기해요</span><p id="fun" style="margin:8px 0 0"></p></div>
+    <h3 class="sec">소개팅 전에 몰래 궁금한 것들</h3>
+    <div id="qa"></div>
+    <h3 class="sec">소개팅 필승 꿀팁</h3>
+    <div class="card"><span class="chip" id="tfn"></span><div class="tips" id="tipsF" style="margin-top:10px"></div></div>
+    <div class="card"><span class="chip b" id="tmn"></span><div class="tips" id="tipsM" style="margin-top:10px"></div></div>
+    <div class="card"><span class="chip">둘이 함께</span><div class="tips" id="tipsT" style="margin-top:10px"></div></div>
+    <div class="quote" id="closing" style="font-size:18px"></div>
+    <button class="cta" id="toFuture">우리 둘의 미래 엿보러 가기 🔮</button>
+  </div>
+</section>
+
+<style>
+.ohg{font-family:ui-monospace,monospace;font-size:14px;line-height:1.7;margin:8px 0;color:var(--ink)}
+.dw{display:flex;gap:6px;overflow-x:auto;padding:4px 2px 8px}
+.dw div{flex:0 0 auto;text-align:center;font-size:12px;color:var(--mute);display:grid;gap:3px}
+.dw .t{width:40px;height:36px;border-radius:10px}.dw .t b{font-size:18px}
+.dw .now{color:var(--pink);font-weight:700}
+.dw .now .t{box-shadow:0 0 0 3px var(--pink)}
+.yr{display:grid;gap:8px;margin-top:8px}
+.yr div{background:var(--pink3);border-radius:16px;padding:12px}
+.yr b{font:17px Jua,sans-serif;color:var(--pink)}
+.yr p{margin:4px 0}
+.fc h3{font-size:18px;margin-bottom:4px}
+.fc p{margin:0}
+.steps{list-style:none;padding:0;margin:8px 0 0;border-left:3px dashed var(--pink2);margin-left:8px}
+.steps li{position:relative;padding:0 0 14px 18px}
+.steps li::before{content:"";position:absolute;left:-9px;top:5px;width:14px;height:14px;border-radius:50%;background:var(--pink)}
+.steps b{display:block;font:16px Jua,sans-serif;color:var(--pink)}
+ul.dots{padding-left:1.2em;margin:6px 0}
+</style>
+<section class="view" id="v-future">
+  <div class="card" style="text-align:center">
+    <h2>우리 둘의 미래 일기</h2>
+    <p style="margin:4px 0 12px">각자의 10년 흐름과 앞으로 3년, 그리고 둘이 함께라면 결혼 타이밍·신혼집·이사·커리어까지 상상해 봐요. 정답이 아니라 수다 거리로요 😉</p>
+    <button class="cta" id="go2">미래 엿보기 🔮</button>
+    <p class="note" id="hint2" style="margin:8px 0 0"></p>
+  </div>
+  <div class="loading" id="load2"></div>
+  <p class="err" id="err2"></p>
+  <div class="ai" id="ai2">
+    <div id="lifePeople"></div>
+    <h3 class="sec">둘이 함께라면</h3>
+    <div id="future"></div>
+    <div class="card"><h3 class="jua" style="font-size:19px">3년 버킷리스트</h3><ul class="steps" id="tl"></ul></div>
+    <div class="card"><span class="chip">지금 같이 해 보면 좋은 것</span><ul class="dots" id="doL"></ul><span class="chip b">살짝 피해 가면 좋은 것</span><ul class="dots" id="avL"></ul></div>
+    <p class="note" id="caution" style="text-align:center"></p>
+  </div>
+</section>
+
+<style>
+#v-chat.on{display:flex;flex-direction:column;min-height:calc(100vh - 230px)}
+.msgs{flex:1;display:flex;flex-direction:column;gap:10px;padding:8px 0}
+.msg{max-width:84%;padding:11px 14px;border-radius:20px;white-space:pre-wrap;font-size:15px}
+.msg.a{align-self:flex-start;background:var(--card);box-shadow:var(--sh);border-top-left-radius:6px}
+.msg.u{align-self:flex-end;background:linear-gradient(135deg,#ff9aab,#ff6f86);color:#fff;border-top-right-radius:6px}
+.sugg{display:flex;gap:6px;overflow-x:auto;padding:6px 0}
+.sugg button{flex:none;min-height:40px;border:1.5px solid var(--pink2);background:var(--card);border-radius:999px;padding:0 14px;font-size:14px;color:var(--pink)}
+.ask{position:fixed;left:50%;transform:translateX(-50%);bottom:74px;width:min(460px,100%);padding:8px 16px;background:var(--bg);display:none;gap:8px;z-index:5}
+.ask.on{display:flex}
+.ask input{border-radius:999px;background:var(--card)}
+.ask button{flex:none;width:48px;height:48px;border-radius:50%;border:0;background:var(--pink);color:#fff;display:grid;place-content:center}
+</style>
+<section class="view" id="v-chat">
+  <div class="card" style="display:flex;gap:10px;align-items:center;padding:12px 14px"><span class="chip">💬 고민 상담소</span><span class="note">두 사람 사주를 다 아는 친구한테 묻듯 편하게</span></div>
+  <div class="msgs" id="msgs"></div>
+  <div class="sugg" id="sugg"></div>
+</section>
+<section class="view" id="v-empty">
+  <div class="card" style="text-align:center;padding:28px 18px">
+    <div id="emptyMasc" style="width:80px;margin:0 auto"></div>
+    <h2 style="margin-top:8px">주인공이 아직 안 왔어요 👀</h2>
+    <p style="color:var(--mute)">만세력 사진 두 장만 넣으면<br>케미 리포트, 미래 일기, 고민 상담이 열려요.</p>
+    <a class="cta" href="#home" style="text-decoration:none">사진 넣으러 가기 📷</a>
+  </div>
+</section>
+</div>
+
+<style>
+nav.tabs{position:fixed;left:50%;transform:translateX(-50%);bottom:0;width:min(460px,100%);height:70px;background:var(--card);border-radius:24px 24px 0 0;box-shadow:0 -6px 20px light-dark(#ffb3c133,#0006);display:grid;grid-template-columns:repeat(4,1fr);z-index:6}
+nav.tabs a{display:grid;justify-items:center;align-content:center;gap:2px;text-decoration:none;color:var(--mute);font-size:12px;font-weight:700}
+nav.tabs a svg{width:26px;height:26px}
+nav.tabs a.on{color:var(--pink)}
+</style>
+<div class="ask" id="ask"><input id="q" placeholder="아무거나 물어봐도 돼요" autocomplete="off"><button id="send" aria-label="보내기"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button></div>
+<nav class="tabs" aria-label="메뉴">
+  <a href="#home" data-v="home"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="M4 11l8-7 8 7v9h-5v-6H9v6H4z"/></svg>시작</a>
+  <a href="#report" data-v="report"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="M12 20s-8-5-8-11a4.5 4.5 0 0 1 8-2.8A4.5 4.5 0 0 1 20 9c0 6-8 11-8 11z"/></svg>케미 리포트</a>
+  <a href="#future" data-v="future"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="M12 3l2.6 5.6 6 .7-4.5 4.1 1.2 6L12 16.5 6.7 19.4l1.2-6L3.4 9.3l6-.7z"/></svg>우리 미래</a>
+  <a href="#chat" data-v="chat"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="M4 5h16v11H9l-5 4z"/></svg>고민 상담</a>
+</nav>
+
+<script src="config.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/lunar-javascript@1.7.3/lunar.js"></script>
+<script>
+{
+const G='甲乙丙丁戊己庚辛壬癸',Z='子丑寅卯辰巳午未申酉戌亥';
+const GK='갑을병정무기경신임계',ZK='자축인묘진사오미신유술해';
+const EK=['나무','불','흙','쇠','물'];
+const ZE=[4,2,0,0,2,1,1,2,3,3,2,4],ZM=[9,5,0,1,4,2,3,5,6,7,4,8];
+const SE=i=>Math.floor(i/2);
+const TGN=[['비견','겁재'],['식신','상관'],['편재','정재'],['편관','정관'],['편인','정인']];
+const POS=[['시주','h'],['일주','d'],['월주','m'],['년주','y']];
+const $=id=>document.getElementById(id);
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const jo=(w,a,b)=>{const s=String(w).replace(/\([^)]*\)$/,''),k=s.charCodeAt(s.length-1);return w+((k>=0xAC00&&k<=0xD7A3&&(k-0xAC00)%28)?a:b)};
+const pad=n=>String(n).padStart(2,'0');
+const today=()=>{const d=new Date();return d.getFullYear()+'-'+pad(d.getMonth()+1)+'-'+pad(d.getDate())};
+
+const rel=(d,o)=>(SE(o)-SE(d)+5)%5;
+const tg=(d,o)=>TGN[rel(d,o)][d%2===o%2?0:1];
+const gz=s=>({s:G.indexOf(s[0]),b:Z.indexOf(s[1])});
+const gzK=p=>GK[p.s]+ZK[p.b];
+const gzH=p=>G[p.s]+Z[p.b];
+
+const LIUHE=[[0,1],[2,11],[3,10],[4,9],[5,8],[6,7]];
+const SANHE=[[8,0,4],[11,3,7],[2,6,10],[5,9,1]];
+const XING=[[2,5],[5,8],[2,8],[1,10],[10,7],[1,7],[0,3]];
+const YUANJIN=[[0,7],[1,6],[2,9],[3,8],[4,11],[5,10]];
+const has=(L,a,b)=>L.some(([x,y])=>(x===a&&y===b)||(x===b&&y===a));
+function brel(a,b){
+  const r=[];if(a===b)return r;
+  if(has(LIUHE,a,b))r.push(['합',1]);
+  if(SANHE.some(g=>g.includes(a)&&g.includes(b)))r.push(['반합',1]);
+  if(Math.abs(a-b)===6)r.push(['충',-1]);
+  if(has(XING,a,b))r.push(['형',-1]);
+  if(has(YUANJIN,a,b))r.push(['원진',-1]);
+  return r;
+}
+const DOHA=b=>[[2,6,10],[8,0,4],[5,9,1],[11,3,7]].findIndex(g=>g.includes(b));
+const DOHAB=[3,9,6,0];
+
+function sajuYear(dt){
+  const y=dt.getFullYear(),lc=Solar.fromYmd(y,6,1).getLunar().getJieQiTable()['立春'];
+  return dt<new Date(lc.getYear(),lc.getMonth()-1,lc.getDay(),lc.getHour(),lc.getMinute())?y-1:y;
+}
+
+function calc(p){
+  const [y,m,d]=p.date.split('-').map(Number);
+  let hh=12,mm=0;
+  if(p.known&&p.time){[hh,mm]=p.time.split(':').map(Number);mm-=p.corr||0}
+  const dt=new Date(y,m-1,d,hh,mm);
+  const ec=Solar.fromYmdHms(dt.getFullYear(),dt.getMonth()+1,dt.getDate(),dt.getHours(),dt.getMinutes(),0).getLunar().getEightChar();
+  ec.setSect(1);
+  const P={y:gz(ec.getYear()),m:gz(ec.getMonth()),d:gz(ec.getDay()),h:p.known&&p.time?gz(ec.getTime()):null};
+  const ds=P.d.s,cnt=[0,0,0,0,0];
+  for(const k of 'hdmy'){const q=P[k];if(q){cnt[SE(q.s)]++;cnt[ZE[q.b]]++}}
+  const yun=ec.getYun(p.g),dsu=Math.max(1,yun.getStartYear());
+  const dws=yun.getDaYun().slice(1,9).map((x,i)=>({p:gz(x.getGanZhi()),age:dsu+10*i}));
+  let sik=0;for(const k of 'hmy'){const q=P[k];if(q){if(k!=='d'&&rel(ds,q.s)===1)sik++;}}
+  for(const k of 'hdmy'){const q=P[k];if(q&&rel(ds,ZM[q.b])===1)sik++}
+  return {...p,P,cnt,dws,dsu,sik,birthSY:sajuYear(dt)};
+}
+
+function isLove(c,q){
+  const want=c.g===0?3:2,ds=c.P.d.s;
+  const star=rel(ds,q.s)===want||rel(ds,ZM[q.b])===want;
+  const dh=[c.P.y.b,c.P.d.b].map(b=>DOHAB[DOHA(b)]).includes(q.b);
+  return {star,dh,any:star||dh};
+}
+
+function score(F,M,sd){
+  const fs=F.P.d.s,ms=M.P.d.s,out=[];
+  const hap=Math.abs(fs-ms)===5;
+  const fSeesM=rel(fs,ms)===3,mSeesF=rel(ms,fs)===2;
+  const nm=c=>c.name||(c.g===0?'여자분':'남자분');
+  const dn=c=>`${GK[c.P.d.s]}(${EK[SE(c.P.d.s)]})`;
+  // 1 끌림
+  let a=hap?13:8;const aw=[];
+  if(hap)aw.push(`두 분의 ‘나’ 글자 ${jo(dn(F),'과','와')} ${jo(dn(M),'이','가')} 서로 끌리는 짝(합)이에요`);
+  if(fSeesM){a+=2;aw.push(`${nm(F)}에게 ${jo(nm(M),'은','는')} 남자 인연 기운이에요`)}
+  if(mSeesF){a+=2;aw.push(`${nm(M)}에게 ${jo(nm(F),'은','는')} 여자 인연 기운이에요`)}
+  if(!aw.length)aw.push('끌림을 만드는 특별한 글자는 없어서, 첫인상보다 대화로 가까워지는 사이예요');
+  out.push(['첫눈에 끌림',Math.min(15,a),15,aw.join('. ')]);
+  // 2 성격
+  const fe=SE(fs),me=SE(ms),r=(me-fe+5)%5;let b,bw;
+  if(hap){b=18;bw=`${jo(EK[fe],'과','와')} ${jo(EK[me],'은','는')} 원래 부딪히는 사이지만, 합이 있어서 부딪힘보다 끌림이 커요`}
+  else if(r===1||r===4){b=18;bw=r===1?`${jo(nm(F)+'('+EK[fe]+')','이','가')} ${jo(nm(M)+'('+EK[me]+')','을','를')} 키워 주는 관계예요`:`${jo(nm(M)+'('+EK[me]+')','이','가')} ${jo(nm(F)+'('+EK[fe]+')','을','를')} 키워 주는 관계예요`}
+  else if(r===0){b=14;bw=`둘 다 ${EK[fe]} 기운이라 친구처럼 말이 잘 통해요`}
+  else{b=10;bw=r===2?`${jo(nm(F)+'('+EK[fe]+')','이','가')} ${jo(nm(M)+'('+EK[me]+')','을','를')} 다듬어 주는 관계라 때로 부딪혀요`:`${jo(nm(M)+'('+EK[me]+')','이','가')} ${jo(nm(F)+'('+EK[fe]+')','을','를')} 다듬어 주는 관계라 때로 부딪혀요`}
+  out.push(['성격 케미',b,20,bw]);
+  // 3 기운 채워주기
+  let c3=9;const fill=[],both=[];
+  for(let e=0;e<5;e++){
+    if(F.cnt[e]<=1&&M.cnt[e]>=2){c3+=4;fill.push(`${jo(nm(M),'이','가')} ${nm(F)}에게 부족한 ${EK[e]}`)}
+    if(M.cnt[e]<=1&&F.cnt[e]>=2){c3+=4;fill.push(`${jo(nm(F),'이','가')} ${nm(M)}에게 부족한 ${EK[e]}`)}
+    if(F.cnt[e]<=1&&M.cnt[e]<=1){c3-=1;both.push(EK[e])}
+  }
+  c3=Math.max(0,Math.min(20,c3));
+  let cw=fill.length?fill.join(', ')+' 기운을 채워 줘요':'서로 채워 주는 기운은 적어요';
+  if(both.length)cw+=`. 둘 다 ${both.join('·')} 기운이 적어서 닮은 점이 많아요`;
+  if(F.cnt.join()===M.cnt.join())cw+='. 오행 개수가 완전히 똑같아요';
+  out.push(['서로 채워 주기',c3,20,cw]);
+  // 4 안정감
+  const dr=brel(F.P.d.b,M.P.d.b);
+  let d4=dr.some(x=>x[1]>0)?13:dr.some(x=>x[1]<0)?6:10;
+  const seen=new Map();
+  for(const k1 of 'hdmy')for(const k2 of 'hdmy'){
+    const x=F.P[k1],y=M.P[k2];if(!x||!y||(k1==='d'&&k2==='d'))continue;
+    for(const [t,v] of brel(x.b,y.b)){const key=[ZK[x.b],ZK[y.b]].sort().join('·')+t;if(!seen.has(key))seen.set(key,[ZK[x.b]+'·'+ZK[y.b],t,v])}
+  }
+  const pos=[...seen.values()].filter(x=>x[2]>0),neg=[...seen.values()].filter(x=>x[2]<0);
+  d4=Math.max(0,Math.min(15,d4+pos.length-neg.length));
+  let dw=`배우자 자리(일지) ${jo(ZK[F.P.d.b]+'·'+ZK[M.P.d.b],'은','는')} `+(dr.length?dr.map(x=>x[0]).join('·')+' 관계예요':'무난한 관계예요');
+  if(pos.length)dw+=`. 잘 맞는 조합 ${pos.length}개(${pos.map(x=>x[0]).join(', ')})`;
+  if(neg.length)dw+=`, 부딪히는 조합 ${neg.length}개(${neg.map(x=>x[0]+' '+x[1]).join(', ')})`;
+  out.push(['함께일 때 편안함',d4,15,dw]);
+  // 5 소통
+  const fc=F.sik,mc=M.sik;let e5,ew;
+  const ok=n=>n>=1&&n<=3;
+  if(ok(fc)&&ok(mc)){e5=12;ew='둘 다 표현하는 기운이 적당해서 대화 템포가 잘 맞아요'}
+  else if(fc===0&&mc===0){e5=6;ew='둘 다 표현하는 기운이 적어서, 먼저 말 꺼내는 연습이 필요해요'}
+  else{e5=9;ew=`표현하는 기운이 ${nm(F)} ${fc}개, ${nm(M)} ${mc}개로 차이가 있어서 한쪽이 대화를 이끌게 돼요`}
+  out.push(['대화 티키타카',e5,15,ew]);
+  // 6 타이밍
+  const sdt=new Date(sd+'T12:00'),lun=Solar.fromYmd(sdt.getFullYear(),sdt.getMonth()+1,sdt.getDate()).getLunar();
+  const yp=gz(lun.getYearInGanZhiByLiChun()),mp=gz(lun.getMonthInGanZhiExact());
+  const fy=isLove(F,yp),my=isLove(M,yp),fm=isLove(F,mp),mm=isLove(M,mp);
+  let t6=fy.any&&my.any?13:fy.any||my.any?10:7;
+  if(fm.any)t6++;if(mm.any)t6++;t6=Math.min(15,t6);
+  const tw=[];
+  const ywho=[fy.any&&nm(F),my.any&&nm(M)].filter(Boolean);
+  tw.push(ywho.length?`올해(${gzK(yp)}년)는 ${ywho.join('·')}에게 연애운이에요`:`올해(${gzK(yp)}년)는 두 분 다 연애운이 강한 해는 아니에요`);
+  const mwho=[fm.any&&nm(F),mm.any&&nm(M)].filter(Boolean);
+  if(mwho.length)tw.push(`소개팅 달(${gzK(mp)}월)은 ${mwho.join('·')}에게 연애운이 들어와요`);
+  out.push(['지금 타이밍',t6,15,tw.join('. ')]);
+  let total=out.reduce((s,x)=>s+x[1],0),bonus=null;
+  if(hap&&rel(fs,ms)===3&&(fs%2!==ms%2)&&rel(ms,fs)===2){bonus='두 분의 ‘나’ 글자가 합이면서, 서로가 서로의 배우자 별(남편·아내를 뜻하는 기운)이에요. 보기 드문 조합이라 +5점을 더했어요.';total+=5}
+  total=Math.min(100,total);
+  const grade=total>=90?['💘 찰떡궁합','이 정도면 사주도 응원하는 사이예요']:total>=75?['💗 꽤 잘 맞는 사이','편하게 가도 좋은 분위기가 날 것 같아요']:total>=60?['💛 만나 보면 알 사이','첫 만남에서 의외의 매력을 발견할지도요']:total>=45?['🤝 반전 매력 조합','달라서 오히려 신선할 수 있어요']:['🌱 천천히 알아 갈 사이','점수는 점수일 뿐! 부담 없이 만나 보세요'];
+  return {items:out,total,bonus,grade,yp,mp,love:{fy,my,fm,mm},pairs:[...seen.values()]};
+}
+
+
+const TASK1='report',TASK2='future',PHOTO='photo';
+function personData(c){
+  const ds=c.P.d.s,pil={};
+  for(const [l,key] of POS){const q=c.P[key];pil[l]=q?{글자:gzH(q)+'('+gzK(q)+')',천간십신:key==='d'?'나(일간)':tg(ds,q.s),지지십신:tg(ds,ZM[q.b]),천간오행:EK[SE(q.s)],지지오행:EK[ZE[q.b]]}:'모름'}
+  const {age,cur}=curDw(c,SY);
+  const yrs=[0,1,2].map(i=>{const Y=SY+i,q=gz(Solar.fromYmd(Y,7,1).getLunar().getYearInGanZhiByLiChun());const lv=isLove(c,q);return {year:Y,세운:gzH(q)+'('+gzK(q)+')',천간십신:tg(ds,q.s),지지십신:tg(ds,ZM[q.b]),연애운:lv.any}});
+  const months=[];for(let i=0;i<24;i++){const dt=new Date(SY,1+i,15);const q=gz(Solar.fromYmd(dt.getFullYear(),dt.getMonth()+1,15).getLunar().getMonthInGanZhiExact());months.push(`${dt.getFullYear()}.${dt.getMonth()+1} ${gzK(q)}(${tg(ds,q.s)}/${tg(ds,ZM[q.b])})`)}
+  return {호칭:c.name||(c.g?'남자분':'여자분'),성별:c.g?'남':'여',생년월일:c.date,태어난시간:c.known&&c.time?c.time:'모름',일간:gzH({s:ds,b:0})[0]+'('+GK[ds]+', '+EK[SE(ds)]+')',원국:pil,오행개수:Object.fromEntries(EK.map((e,i)=>[e,c.cnt[i]])),표현기운개수:c.sik,전통나이:age,대운수:c.dsu,대운:c.dws.map(d=>`${d.age}세 ${gzK(d.p)}(${tg(ds,d.p.s)}/${tg(ds,ZM[d.p.b])})`),현재대운:cur?`${cur.age}세 ${gzK(cur.p)}`:'시작 전',세운3년:yrs,월운24개월:months};
+}
+function dataForAI(){
+  return {소개팅날짜:$('sdate').value,여자:personData(F),남자:personData(M),
+    궁합점수:{총점:S.total,등급:S.grade[0],항목:S.items.map(([n,v,mx,w])=>({항목:n,점수:`${v}/${mx}`,근거:w})),보너스:S.bonus||'없음'},
+    두사람지지관계:S.pairs.map(x=>x[0]+' '+x[1]),
+    소개팅시점:{올해:gzK(S.yp),소개팅달:gzK(S.mp)}};
+}
+
+
+
+
+// ---------- 아바타 & 장식 ----------
+function avatar(g){
+  const hair=g?'#4a3a40':'#5a3d33',skin='#ffe2d4',bg=g?'#dce9fb':'#ffe0e6';
+  const h=g?`<path d="M18 30c0-12 8-18 14-18s15 5 14 18c-3-6-8-8-14-8s-11 2-14 8z" fill="${hair}"/>`:`<path d="M14 52c-2-14 0-26 6-32 6-7 18-7 24 0 6 6 8 18 6 32-3-2-5-6-5-10V30c-5 2-16 2-26 0v12c0 4-2 8-5 10z" fill="${hair}"/>`;
+  return `<svg class="av" viewBox="0 0 64 64" aria-hidden="true"><circle cx="32" cy="32" r="32" fill="${bg}"/>${g?'':h}<circle cx="32" cy="34" r="14" fill="${skin}"/>${g?h:'<path d="M18 30c2-9 8-13 14-13s12 4 14 13c-6-3-10-7-14-9-4 2-8 6-14 9z" fill="'+hair+'"/>'}<circle cx="27" cy="35" r="1.8" fill="#3b2a2f"/><circle cx="37" cy="35" r="1.8" fill="#3b2a2f"/><ellipse cx="24" cy="39" rx="2.6" ry="1.6" fill="#ff8a9c" opacity=".6"/><ellipse cx="40" cy="39" rx="2.6" ry="1.6" fill="#ff8a9c" opacity=".6"/><path d="M29.5 40.5q2.5 2 5 0" stroke="#3b2a2f" stroke-width="1.6" fill="none" stroke-linecap="round"/><path d="M14 64c2-9 9-13 18-13s16 4 18 13" fill="${g?'#7aa6e0':'#ff9aab'}"/></svg>`;
+}
+const HEART='<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-9-5.5-9-12a5 5 0 0 1 9-3 5 5 0 0 1 9 3c0 6.5-9 12-9 12z" fill="#fff"/></svg>';
+const HEARTP='<svg class="hs" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-9-5.5-9-12a5 5 0 0 1 9-3 5 5 0 0 1 9 3c0 6.5-9 12-9 12z" fill="#ff6f86"/></svg>';
+const MASC=document.querySelector('.mascot').outerHTML.replace('class="mascot bob"','class="bob"');
+{const d=$('deco'),W=innerWidth,H=innerHeight;let s='';const pts=[[.06,.12,26],[.12,.55,18],[.08,.82,30],[.9,.18,22],[.94,.48,30],[.88,.78,18],[.2,.3,14],[.8,.35,14]];
+ for(const [x,y,r] of pts)s+=`<path transform="translate(${x*W} ${y*H}) scale(${r/24})" d="M12 21s-9-5.5-9-12a5 5 0 0 1 9-3 5 5 0 0 1 9 3c0 6.5-9 12-9 12z" fill="#ff8a9c" opacity=".35"/>`;
+ d.setAttribute('viewBox',`0 0 ${W} ${H}`);d.innerHTML=s}
+
+// ---------- 매칭(입력) ----------
+const SAMPLE={f:{name:'지은',date:'1996-04-18',time:'14:20',corr:30},m:{name:'현우',date:'1994-09-03',time:'08:10',corr:30}};
+function slotHTML(k){
+  const g=k==='m'?1:0,lab=g?'남자':'여자';
+  return `<label class="pick" for="${k}photo" id="${k}pick">${avatar(g)}<span class="plus" aria-hidden="true">+</span><span class="ttl">${g?'그의':'그녀의'} 만세력</span><span class="sm" id="${k}hint">눌러서 사진 쏙 넣기</span><input type="file" accept="image/*" id="${k}photo"></label>
+  <img class="thumb" id="${k}thumb" alt="${lab} 만세력 사진">
+  <div class="got" id="${k}got"></div>
+  <div class="status" id="${k}status"></div>
+  <button class="lnk" id="${k}edit">사진 없이 적을게요</button>
+  <div class="form" id="${k}form">
+    <label>이름 또는 호칭<input id="${k}name" autocomplete="off"></label>
+    <label>양력 생년월일<input type="date" id="${k}date"></label>
+    <label>태어난 시간<input type="time" id="${k}time"></label>
+    <label class="chk"><input type="checkbox" id="${k}unk"> 시간 모름</label>
+    <label>시간 보정(분 빼기)<input type="number" id="${k}corr" min="0" max="60" value="30"></label>
+  </div>`;
+}
+function profHTML(k){
+  const g=k==='m'?1:0;
+  return `<div class="ph">${avatar(g)}<div class="grow"><h3 id="${k}title"></h3><div class="note" id="${k}sub"></div></div><span class="chip ${g?'b':''}">${g?'남자':'여자'}</span></div>
+  <div class="mini" id="${k}chart"></div>
+  <div class="oh" id="${k}oh"></div><div class="ohl" id="${k}ohl"></div>
+  <div class="dwl" id="${k}dw"></div>`;
+}
+$('sf').innerHTML=slotHTML('f');$('sm').innerHTML=slotHTML('m');
+$('pf').innerHTML=profHTML('f');$('pm').innerHTML=profHTML('m');
+const openForm=(k,on=true)=>{$(k+'form').classList.toggle('on',on);$(k+'edit').textContent=on?'접어 둘게요':'사진 없이 적을게요'};
+for(const k of ['f','m'])$(k+'edit').addEventListener('click',()=>openForm(k,!$(k+'form').classList.contains('on')));
+$('sdate').value=today();
+const read=k=>({name:$(k+'name').value.trim(),date:$(k+'date').value,time:$(k+'time').value,known:!$(k+'unk').checked,corr:Number($(k+'corr').value)||0,g:k==='f'?0:1});
+const filled=k=>/^\d{4}-\d{2}-\d{2}$/.test($(k+'date').value);
+function slotState(k){
+  const ok=filled(k),p=read(k);
+  $('s'+k).classList.toggle('done',ok);
+  $(k+'got').textContent=ok?`✓ ${p.name||(k==='f'?'여자분':'남자분')}\n${p.date.replaceAll('-','.')} ${p.known&&p.time?p.time:'시간 모름'}`:'';
+  $(k+'got').style.whiteSpace='pre-line';
+  const both=filled('f')&&filled('m');
+  $('go').disabled=!both;$('goHint').textContent=both?'준비 완료! 두근두근 눌러 볼까요?':'두 사람 다 넣으면 버튼에 불이 들어와요';
+}
+function tile(p,sm){return p?`<div class="t e${SE(p.s)}"><b>${G[p.s]}</b>${sm?'':`<small>${GK[p.s]}</small>`}</div>`:'<div class="t x"><small>모름</small></div>'}
+function btile(p,sm){return p?`<div class="t e${ZE[p.b]}"><b>${Z[p.b]}</b>${sm?'':`<small>${ZK[p.b]}</small>`}</div>`:'<div class="t x"><small>모름</small></div>'}
+const OHC=['#6cc591','#ff7a72','#ffd36e','#d9d4cf','#4a4650'];
+function curDw(c,sy){const age=sy-c.birthSY+1;let cur=null;for(const d of c.dws)if(d.age<=age)cur=d;return {age,cur}}
+const nmOf=c=>c.name||(c.g?'남자분':'여자분');
+
+function drawProf(k,c){
+  const ds=c.P.d.s;
+  let h=POS.map(([l])=>`<div class="lb">${l}</div>`).join('');
+  h+=POS.map(([,key])=>{const q=c.P[key];return `<div class="tg ${key==='d'?'me':''}">${q?(key==='d'?'나':tg(ds,q.s)):'–'}</div>`}).join('');
+  h+=POS.map(([,key])=>tile(c.P[key])).join('')+POS.map(([,key])=>btile(c.P[key])).join('');
+  h+=POS.map(([,key])=>{const q=c.P[key];return `<div class="tg">${q?tg(ds,ZM[q.b]):'–'}</div>`}).join('');
+  $(k+'chart').innerHTML=h;
+  const tot=c.cnt.reduce((a,b)=>a+b,0);
+  $(k+'oh').innerHTML=c.cnt.map((n,i)=>n?`<i style="width:${n/tot*100}%;background:${OHC[i]}"></i>`:'').join('');
+  $(k+'ohl').innerHTML=c.cnt.map((n,i)=>`<span>${EK[i]} ${n}</span>`).join('');
+  const {age,cur}=curDw(c,SY);
+  $(k+'dw').textContent=`지금 ${age}세(전통나이) · 현재 10년 흐름 `+(cur?`${gzK(cur.p)} (${cur.age}~${cur.age+9}세)`:'시작 전');
+  $(k+'title').textContent=nmOf(c);
+  $(k+'sub').textContent=`${c.date.replaceAll('-','.')} · ${c.known&&c.time?c.time:'시간 모름'}`;
+}
+
+let F,M,S,SY,ready=false,got1=false,got2=false,chatLog=[];
+function compute(){
+  try{F=calc(read('f'));M=calc(read('m'));const sd=$('sdate').value||today();SY=sajuYear(new Date(sd+'T12:00'));S=score(F,M,sd)}
+  catch(e){$('goHint').textContent='생년월일을 확인해 주세요.';return false}
+  drawProf('f',F);drawProf('m',M);
+  $('matchCard').innerHTML=`<div>${avatar(0)}<div class="nm">${esc(nmOf(F))}</div></div><div class="hb">${HEART}<div class="sc">${S.total}점</div><div class="gr">${S.grade[0]}</div></div><div>${avatar(1)}<div class="nm">${esc(nmOf(M))}</div></div>`;
+  $('rpair').innerHTML=avatar(0)+HEARTP+avatar(1);
+  $('rtitle').innerHTML=`${esc(nmOf(F))} 💗 ${esc(nmOf(M))}<br>두 분의 케미는 <em>‘${esc(S.grade[0].replace(/^\S+\s/,''))}’</em>!`;
+  $('garc').setAttribute('stroke-dasharray',`${S.total} 100`);$('total').textContent=S.total;$('gline').textContent=S.grade[1];
+  $('bars').innerHTML=S.items.map(([n,v,mx,w])=>`<div class="bar"><div class="row"><span class="name">${n}</span><span class="v">${v} / ${mx}</span></div><div class="trk"><i style="width:${v/mx*100}%"></i></div><div class="why">${esc(w)}</div></div>`).join('');
+  $('bonus').innerHTML=S.bonus?`<div class="bonus">✨ 특별 보너스 +5점 · ${esc(S.bonus)}</div>`:'';
+  return true;
+}
+function resetAI(){got1=got2=false;chatLog=[];for(const id of ['ai1','ai2'])$(id).classList.remove('on');$('retry1').style.display='none';drawChat()}
+let tmr;
+function changed(){slotState('f');slotState('m');clearTimeout(tmr);tmr=setTimeout(()=>{resetAI();if(ready&&filled('f')&&filled('m'))compute();else{ready=false;layout()}},250)}
+function layout(){$('homeStart').classList.toggle('on',!ready);$('homeProf').classList.toggle('on',ready)}
+function start(){if(!(filled('f')&&filled('m'))||!compute())return false;ready=true;layout();scrollTo(0,0);return true}
+for(const k of ['f','m'])for(const f of ['name','date','time','unk','corr'])$(k+f).addEventListener('input',changed);
+$('sdate').addEventListener('input',changed);
+
+// ---------- 탭 ----------
+const VIEWS=['home','report','future','chat'];
+function show(){
+  const v=VIEWS.includes(location.hash.slice(1))?location.hash.slice(1):'home';
+  const empty=!ready&&v!=='home';
+  for(const x of VIEWS)$('v-'+x).classList.toggle('on',x===v&&!empty);
+  $('v-empty').classList.toggle('on',empty);
+  for(const a of document.querySelectorAll('nav.tabs a'))a.classList.toggle('on',a.dataset.v===v);
+  $('ask').classList.toggle('on',v==='chat'&&!empty);
+  scrollTo(0,0);
+  if(v==='future')$('hint2').textContent=got1?'':'케미 리포트를 먼저 보고 오면 더 재밌어요!';
+}
+addEventListener('hashchange',show);
+const go=v=>{if(location.hash==='#'+v)show();else location.hash=v};
+
+// ---------- Claude ----------
+let sample=null;
+async function callAPI(body){
+  let r;try{r=await fetch(window.API_URL,{method:'POST',headers:{'content-type':'application/json'},body:JSON.stringify(body)})}catch{throw {code:'network'}}
+  if(r.status===429)throw {code:'rate_limited'};
+  if(!r.ok)throw {code:'error'};
+  return (await r.json()).text||'';
+}
+function shrink(file){return new Promise((res,rej)=>{const img=new Image();img.onload=()=>{const k=Math.min(1,1600/Math.max(img.width,img.height)),c=document.createElement('canvas');c.width=Math.round(img.width*k);c.height=Math.round(img.height*k);c.getContext('2d').drawImage(img,0,0,c.width,c.height);URL.revokeObjectURL(img.src);res(c.toDataURL('image/jpeg',0.88).split(',')[1])};img.onerror=rej;img.src=URL.createObjectURL(file)})}
+async function ask(task,opts={}){
+  const body={task};if(opts.data)body.data=opts.data;
+  if(opts.images)body.image={type:'image/jpeg',data:await shrink(opts.images[0])};
+  const t=await callAPI(body);return JSON.parse(t.slice(t.indexOf('{'),t.lastIndexOf('}')+1));
+}
+function errMsg(e){return e&&e.code==='rate_limited'?'요청이 많아요. 잠시 뒤에 다시 눌러 주세요.':e&&e.code==='network'?'인터넷 연결을 확인해 주세요.':'풀이를 가져오지 못했어요. 다시 눌러 주세요.'}
+function ticker(el,msg){const t0=Date.now();el.classList.add('on');const draw=()=>{el.innerHTML=MASC+`<p class="jua" style="font-size:18px;margin:6px 0 0">${msg}</p><p class="note">${Math.round((Date.now()-t0)/1000)}초</p>`};draw();const id=setInterval(draw,1000);return ()=>{clearInterval(id);el.classList.remove('on')}}
+const set=(id,t)=>{$(id).textContent=t??''};
+const ICON={'옷':'<path d="M8 4l4 2 4-2 4 4-3 3v9H7v-9L4 8z"/>','호감':'<path d="M12 20s-8-5-8-11a4.5 4.5 0 0 1 8-2.8A4.5 4.5 0 0 1 20 9c0 6-8 11-8 11z"/>','장소':'<path d="M12 21s-7-6-7-11a7 7 0 0 1 14 0c0 5-7 11-7 11z"/><circle cx="12" cy="10" r="2.5"/>','시간':'<circle cx="12" cy="12" r="8"/><path d="M12 8v4l3 2"/>','대화':'<path d="M4 5h16v11H9l-5 4z"/>','애프터':'<rect x="7" y="3" width="10" height="18" rx="2"/><path d="M11 18h2"/>'};
+function icon(t,col){const k=Object.keys(ICON).find(x=>String(t).includes(x))||'호감';return `<span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="${col}" stroke-width="2" stroke-linejoin="round" stroke-linecap="round">${ICON[k]}</svg></span>`}
+const tipList=(arr,b)=>(arr||[]).map(t=>`<div class="tip ${b?'b':''}">${icon(t.title,b?'#5b8fd6':'#ff6f86')}<div><b>${esc(t.title)}</b><span>${esc(t.text)}</span></div></div>`).join('');
+
+function render1(r){
+  got1=true;
+  set('summary',r.summary);
+  $('people').innerHTML=[[0,F,r.people?.female],[1,M,r.people?.male]].map(([g,c,t])=>`<div class="who" style="margin:${g?'14px':'0'} 0 0">${avatar(g)}<div><h3>${esc(nmOf(c))}</h3><p>${esc(t)}</p></div></div>`).join('');
+  $('funC').style.display=r.fun_fact?'':'none';set('fun',r.fun_fact);
+  $('qa').innerHTML=(r.qa||[]).map((x,i)=>`<details class="qa" ${i<2?'open':''}><summary>${esc(x.q)}</summary><p>${esc(x.a)}</p></details>`).join('');
+  set('tfn',nmOf(F)+'에게');set('tmn',nmOf(M)+'에게');
+  $('tipsF').innerHTML=tipList(r.tips?.female);$('tipsM').innerHTML=tipList(r.tips?.male,1);$('tipsT').innerHTML=tipList(r.tips?.together);
+  set('closing',r.closing);
+  $('ai1').classList.add('on');$('retry1').style.display='none';
+}
+async function run1(){
+  if(!sample){set('err1','아직 서버 주소(config.js)가 설정되지 않아서 이야기를 받아 올 수 없어요. 점수는 위에서 볼 수 있어요.');return}
+  if(got1)return;
+  $('go').disabled=$('go1').disabled=true;set('err1','');$('retry1').style.display='none';
+  const stop=ticker($('load1'),'두 사람 이야기를 몰래 엿보는 중… 👀');
+  try{render1(await ask(TASK1,{data:dataForAI()}))}catch(e){set('err1',errMsg(e));$('retry1').style.display=''}
+  finally{stop();$('go').disabled=$('go1').disabled=false}
+}
+$('go').addEventListener('click',()=>{if(start()){go('report');run1()}});
+$('toReport').addEventListener('click',()=>{go('report');run1()});
+$('restart').addEventListener('click',()=>{ready=false;resetAI();layout();for(const k of ['f','m']){for(const f of ['name','date','time'])$(k+f).value='';$(k+'unk').checked=false;$(k+'corr').value=30;$(k+'thumb').style.display='none';$(k+'status').textContent='';$(k+'hint').textContent='눌러서 사진 쏙 넣기';openForm(k,false);slotState(k)}scrollTo(0,0)});
+$('manualBoth').addEventListener('click',()=>{openForm('f');openForm('m');$('sf').scrollIntoView({behavior:'smooth'})});
+$('demo').addEventListener('click',()=>{for(const k of ['f','m']){const d=SAMPLE[k];$(k+'name').value=d.name;$(k+'date').value=d.date;$(k+'time').value=d.time;$(k+'unk').checked=false;$(k+'corr').value=d.corr;slotState(k)}start();});
+$('go1').addEventListener('click',run1);
+$('toFuture').addEventListener('click',()=>{go('future');run2()});
+
+function dwRow(c){const {cur}=curDw(c,SY);return `<div class="dw">${c.dws.map(d=>`<div class="${cur&&d.age===cur.age?'now':''}">${d.age}세${tile(d.p,1)}${btile(d.p,1)}</div>`).join('')}</div>`}
+function ohGraph(c){return `<div class="ohg">${c.cnt.map((n,i)=>`${EK[i].padEnd(2,'　')} ${'■'.repeat(n)}${'□'.repeat(Math.max(0,4-n))} ${n}`).join('<br>')}</div>`}
+function render2(r){
+  got2=true;
+  $('lifePeople').innerHTML=[[0,F,r.female],[1,M,r.male]].map(([g,c,x])=>{x=x||{};return `<div class="card"><div class="who">${avatar(g)}<div><h3>${esc(nmOf(c))}의 흐름</h3><p>${esc(x.nature)}</p></div></div>
+    ${ohGraph(c)}<p><span class="chip ${g?'b':''}">내 기운의 세기</span><br>${esc(x.strength)}</p><p><span class="chip ${g?'b':''}">나에게 힘이 되는 기운</span><br>${esc(x.yongsin)}</p>
+    <p style="margin-bottom:4px"><span class="chip ${g?'b':''}">10년 흐름</span></p>${dwRow(c)}<p style="margin-top:0">${esc(x.daewoon)}</p>
+    <div class="yr">${(x.years||[]).map(y=>`<div><b>${esc(y.year)} · ${esc(y.label)}</b><p>${esc(y.text)}</p><p class="note">좋은 달 ${esc(y.good)} · 조심할 달 ${esc(y.careful)}</p></div>`).join('')}</div></div>`}).join('');
+  const f=r.future||{};
+  $('future').innerHTML=[['💍 연애에서 결혼까지',f.love],['🏠 신혼집·부동산',f.home],['🚚 이사 방향과 환경',f.move],['💼 커리어',f.career]].map(([t,v])=>`<div class="card fc"><h3>${t}</h3><p>${esc(v)}</p></div>`).join('');
+  $('tl').innerHTML=(f.timeline||[]).map(x=>`<li><b>${esc(x.when)}</b>${esc(x.what)}</li>`).join('');
+  $('doL').innerHTML=(f.do||[]).map(x=>`<li>${esc(x)}</li>`).join('');
+  $('avL').innerHTML=(f.avoid||[]).map(x=>`<li>${esc(x)}</li>`).join('');
+  set('caution',f.caution);
+  $('ai2').classList.add('on');
+}
+async function run2(){
+  if(!sample){set('err2','이 화면에서는 AI 풀이를 쓸 수 없어요.');return}
+  if(got2)return;
+  $('go2').disabled=true;set('err2','');
+  const stop=ticker($('load2'),'미래 일기장을 넘겨 보는 중… 📖');
+  try{render2(await ask(TASK2,{data:dataForAI()}))}catch(e){set('err2',errMsg(e))}
+  finally{stop();$('go2').disabled=false}
+}
+$('go2').addEventListener('click',run2);
+
+// ---------- 상담 채팅 ----------
+const SUGG=['첫 데이트 어디가 좋을까?','애프터 연락 언제 보내?','서로 조심할 말투 있어?','우리 결혼하면 언제쯤?'];
+function drawChat(){
+  const hello=`안녕하세요! 저는 ${F?nmOf(F):''} 님과 ${M?nmOf(M):''} 님 사주를 다 알고 있는 연애 상담 친구예요 🍑 설렘 지수는 ${S?S.total:'–'}점! 믿거나 말거나, 궁금한 건 뭐든 물어보세요.`;
+  $('msgs').innerHTML=`<div class="msg a">${esc(hello)}</div>`+chatLog.map(m=>`<div class="msg ${m.role==='user'?'u':'a'}">${esc(m.shown??m.content)}</div>`).join('');
+  $('sugg').innerHTML=chatLog.length?'':SUGG.map(s=>`<button>${esc(s)}</button>`).join('');
+}
+$('sugg').addEventListener('click',e=>{const b=e.target.closest('button');if(b){$('q').value=b.textContent;sendQ()}});
+let busy=false;
+async function sendQ(){
+  const q=$('q').value.trim();if(!q||busy)return;
+  if(!sample){chatLog.push({role:'user',content:q},{role:'assistant',content:'이 화면에서는 상담 채팅을 쓸 수 없어요.'});drawChat();return}
+  busy=true;$('q').value='';
+  chatLog.push({role:'user',content:q});
+  drawChat();
+  const bub=document.createElement('div');bub.className='msg a';bub.textContent='생각하는 중…';$('msgs').appendChild(bub);bub.scrollIntoView({block:'end',behavior:'smooth'});
+  try{
+    const text=await callAPI({task:'chat',data:dataForAI(),messages:chatLog.map(m=>({role:m.role,content:m.content}))});
+    chatLog.push({role:'assistant',content:text});
+  }catch(e){chatLog.pop();bub.textContent=errMsg(e).replace('풀이를','답을');busy=false;return}
+  busy=false;drawChat();$('msgs').lastElementChild.scrollIntoView({block:'end',behavior:'smooth'});
+}
+$('send').addEventListener('click',sendQ);
+$('q').addEventListener('keydown',e=>{if(e.key==='Enter'&&!e.isComposing){e.preventDefault();sendQ()}});
+
+// ---------- 사진 ----------
+async function readPhoto(k,file){
+  const st=$(k+'status');st.className='status';
+  if(!sample){st.textContent='이 화면에서는 사진 읽기를 쓸 수 없어요. ‘직접 입력하기’로 넣어 주세요.';return}
+  const th=$(k+'thumb');try{th.src=URL.createObjectURL(file);th.style.display='block'}catch{}
+  $(k+'hint').textContent='다른 사진으로 바꿀래요? 눌러 주세요';
+  st.textContent='사진 속 글자 읽는 중… 🔍';
+  try{
+    const r=await ask(PHOTO,{images:[file]});
+    if(!r||r.is_manseryeok===false||!r.solar_date){st.textContent='만세력 화면을 찾지 못했어요. 다른 사진을 올리거나 직접 넣어 주세요.';st.classList.add('warn');return}
+    if(r.name)$(k+'name').value=r.name;
+    $(k+'date').value=r.solar_date;
+    if(r.time){$(k+'time').value=r.time;$(k+'unk').checked=false}else $(k+'unk').checked=true;
+    if(typeof r.correction==='number')$(k+'corr').value=Math.abs(r.correction);
+    slotState(k);resetAI();if(ready)compute();
+    const c=calc(read(k)),diff=[],map={hour:['시주','h'],day:['일주','d'],month:['월주','m'],year:['년주','y']};
+    for(const [kk,[lab,key]] of Object.entries(map)){const v=r.pillars?.[kk];if(v&&c.P[key]&&v!==gzH(c.P[key]))diff.push(`${lab}: 사진 ${v} / 계산 ${gzH(c.P[key])}`)}
+    if(diff.length){st.textContent='사진과 계산이 다른 글자가 있어요. 생년월일·시간을 확인해 주세요. '+diff.join(', ');st.classList.add('warn');openForm(k)}
+    else st.textContent='글자까지 꼼꼼히 확인 완료! ✨';
+  }catch(e){st.textContent=errMsg(e).replace('풀이를','사진을');st.classList.add('warn')}
+}
+for(const k of ['f','m'])$(k+'photo').addEventListener('change',e=>{const f=e.target.files[0];if(f)readPhoto(k,f);e.target.value=''});
+
+$('emptyMasc').innerHTML=MASC;
+slotState('f');slotState('m');layout();drawChat();show();
+(async()=>{
+  sample=window.API_URL&&!/YOUR-/.test(window.API_URL)?true:null;
+  if(!sample)for(const k of ['f','m']){$(k+'hint').textContent='여기서는 사진 읽기가 안 돼요. 아래에 적어 주세요';$(k+'photo').disabled=true;openForm(k)}
+})();
+}
+</script>
+<script>if('serviceWorker' in navigator)addEventListener('load',()=>navigator.serviceWorker.register('sw.js').catch(()=>{}))</script>
+</body>
+</html>
